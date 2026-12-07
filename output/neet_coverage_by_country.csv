@@ -1,0 +1,55 @@
+iso3,country,neet_years,subregion
+CAF,Central African Republic,0,Sub-Saharan Africa
+ERI,Eritrea,0,Sub-Saharan Africa
+LBY,Libya,0,North Africa & Djibouti
+GAB,Gabon,1,Sub-Saharan Africa
+GNQ,Equatorial Guinea,1,Sub-Saharan Africa
+MAR,Morocco,1,North Africa & Djibouti
+MOZ,Mozambique,1,Sub-Saharan Africa
+SSD,South Sudan,1,Sub-Saharan Africa
+STP,São Tomé and Principe,1,Sub-Saharan Africa
+COG,Congo,2,Sub-Saharan Africa
+DJI,Djibouti,2,North Africa & Djibouti
+ETH,Ethiopia,2,Sub-Saharan Africa
+LSO,Lesotho,2,Sub-Saharan Africa
+MDG,Madagascar,2,Sub-Saharan Africa
+SOM,Somalia,2,Sub-Saharan Africa
+TCD,Chad,2,Sub-Saharan Africa
+COD,Dem. Rep. Congo,3,Sub-Saharan Africa
+COM,Comoros,3,Sub-Saharan Africa
+GIN,Guinea,3,Sub-Saharan Africa
+GNB,Guinea-Bissau,3,Sub-Saharan Africa
+MRT,Mauritania,3,Sub-Saharan Africa
+SDN,Sudan,3,Sub-Saharan Africa
+SLE,Sierra Leone,3,Sub-Saharan Africa
+SWZ,Eswatini,3,Sub-Saharan Africa
+BDI,Burundi,4,Sub-Saharan Africa
+BEN,Benin,4,Sub-Saharan Africa
+CPV,Cabo Verde,4,Sub-Saharan Africa
+GMB,The Gambia,4,Sub-Saharan Africa
+KEN,Kenya,4,Sub-Saharan Africa
+LBR,Liberia,4,Sub-Saharan Africa
+CMR,Cameroon,5,Sub-Saharan Africa
+NER,Niger,5,Sub-Saharan Africa
+SYC,Seychelles,5,Sub-Saharan Africa
+CIV,Côte d'Ivoire,6,Sub-Saharan Africa
+MWI,Malawi,6,Sub-Saharan Africa
+TUN,Tunisia,6,North Africa & Djibouti
+BFA,Burkina Faso,7,Sub-Saharan Africa
+NAM,Namibia,7,Sub-Saharan Africa
+NGA,Nigeria,7,Sub-Saharan Africa
+TGO,Togo,7,Sub-Saharan Africa
+BWA,Botswana,8,Sub-Saharan Africa
+DZA,Algeria,8,North Africa & Djibouti
+ZWE,Zimbabwe,8,Sub-Saharan Africa
+SEN,Senegal,9,Sub-Saharan Africa
+UGA,Uganda,9,Sub-Saharan Africa
+RWA,Rwanda,10,Sub-Saharan Africa
+TZA,Tanzania,10,Sub-Saharan Africa
+ZMB,Zambia,10,Sub-Saharan Africa
+AGO,Angola,11,Sub-Saharan Africa
+GHA,Ghana,11,Sub-Saharan Africa
+MLI,Mali,13,Sub-Saharan Africa
+EGY,Egypt,17,North Africa & Djibouti
+ZAF,South Africa,21,Sub-Saharan Africa
+MUS,Mauritius,24,Sub-Saharan Africa

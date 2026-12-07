@@ -1,0 +1,49 @@
+sample,model,term,estimate,se,p,n_obs,n_countries
+Main,Pooled OLS (between + within),gdp10,0.8114583627540454,0.29061430524322235,0.0054130071524442665,586,51
+Main,Pooled OLS (between + within),elec10,1.7187666358576217,1.0739860055057828,0.11008020509812916,586,51
+Main,Pooled OLS (between + within),net10,0.9761262584476175,1.3346846627029243,0.46486810065295703,586,51
+Main,Pooled OLS (between + within),cmort10,-2.08297658537488,0.3807192822683974,6.740772711270626e-8,586,51
+Main,Two-way fixed effects (within country),gdp10,0.22903889169585473,0.19942764423895998,0.25130626550251195,586,51
+Main,Two-way fixed effects (within country),elec10,3.401897047194188,1.0960400563579726,0.0020161131784852153,586,51
+Main,Two-way fixed effects (within country),net10,0.37108617581514824,0.8868818082172818,0.6758179116183634,586,51
+Main,Two-way fixed effects (within country),cmort10,-0.5111745807478539,0.5119868461487268,0.3185505068441746,586,51
+Main,Two-way FE + country-specific linear trends,gdp10,0.027936045616952274,0.19644914880889713,0.8869796973213991,586,51
+Main,Two-way FE + country-specific linear trends,elec10,0.27798277857547743,0.8580708264902033,0.7461120802810433,586,51
+Main,Two-way FE + country-specific linear trends,net10,-0.21578704433156135,0.7567009520445238,0.77564225573428,586,51
+Main,Two-way FE + country-specific linear trends,cmort10,0.28022351045251537,0.5536512308647129,0.6130001715572397,586,51
+Robustness: covariates lagged 1 year,Pooled OLS (between + within),gdp10,0.792727371446288,0.29036859039301266,0.006537244802546674,568,50
+Robustness: covariates lagged 1 year,Pooled OLS (between + within),elec10,1.7881410263329462,1.05727987525616,0.09135884188971886,568,50
+Robustness: covariates lagged 1 year,Pooled OLS (between + within),net10,0.9793322697631776,1.3496056205236315,0.46836952021985634,568,50
+Robustness: covariates lagged 1 year,Pooled OLS (between + within),cmort10,-2.042359813602042,0.3839052254983406,1.5189636892771795e-7,568,50
+Robustness: covariates lagged 1 year,Two-way fixed effects (within country),gdp10,0.282341154544279,0.21313811379350375,0.18588642025269225,568,50
+Robustness: covariates lagged 1 year,Two-way fixed effects (within country),elec10,3.148646778078276,1.0671923201330815,0.0033239686589372147,568,50
+Robustness: covariates lagged 1 year,Two-way fixed effects (within country),net10,0.569223353659279,0.8507537619064964,0.5037556036669815,568,50
+Robustness: covariates lagged 1 year,Two-way fixed effects (within country),cmort10,-0.739638342070402,0.5009933640174533,0.14048752976025988,568,50
+Robustness: covariates lagged 1 year,Two-way FE + country-specific linear trends,gdp10,0.07269020725154882,0.21928007137015754,0.7404257663633667,568,50
+Robustness: covariates lagged 1 year,Two-way FE + country-specific linear trends,elec10,-0.004996531018073808,0.8109716484932536,0.9950868743356898,568,50
+Robustness: covariates lagged 1 year,Two-way FE + country-specific linear trends,net10,-0.6400810489012955,0.8151607109195653,0.43273924205435554,568,50
+Robustness: covariates lagged 1 year,Two-way FE + country-specific linear trends,cmort10,0.1207186611154734,0.5495119034951628,0.8262177691083754,568,50
+Robustness: countries with >= 10 years reported,Pooled OLS (between + within),gdp10,0.6468233649722396,0.3340222113188864,0.053403184193490494,499,33
+Robustness: countries with >= 10 years reported,Pooled OLS (between + within),elec10,2.4790534689299433,1.1444338831147403,0.03079389820724589,499,33
+Robustness: countries with >= 10 years reported,Pooled OLS (between + within),net10,1.1878643687698485,1.290264638376527,0.3577076996506161,499,33
+Robustness: countries with >= 10 years reported,Pooled OLS (between + within),cmort10,-1.784213184706757,0.3588270513365656,9.255780072255817e-7,499,33
+Robustness: countries with >= 10 years reported,Two-way fixed effects (within country),gdp10,0.27982148535638884,0.20044885716822544,0.16342136588325742,499,33
+Robustness: countries with >= 10 years reported,Two-way fixed effects (within country),elec10,3.722962493938208,1.1814405226632536,0.001736237102111199,499,33
+Robustness: countries with >= 10 years reported,Two-way fixed effects (within country),net10,-0.16980361135778752,0.9995902900781503,0.8651873970534187,499,33
+Robustness: countries with >= 10 years reported,Two-way fixed effects (within country),cmort10,-0.25579159117910616,0.5578410994875351,0.646790514944896,499,33
+Robustness: countries with >= 10 years reported,Two-way FE + country-specific linear trends,gdp10,0.13216944936306177,0.17801685360127753,0.4582359980130911,499,33
+Robustness: countries with >= 10 years reported,Two-way FE + country-specific linear trends,elec10,0.5379826658346564,0.8069110192440521,0.5053259285497413,499,33
+Robustness: countries with >= 10 years reported,Two-way FE + country-specific linear trends,net10,-0.656175264395048,0.7751355433934917,0.3977499257128271,499,33
+Robustness: countries with >= 10 years reported,Two-way FE + country-specific linear trends,cmort10,0.05266694435696283,0.5259665027162111,0.9202870475582794,499,33
+Robustness: drop GER > 100,Pooled OLS (between + within),gdp10,0.7820864175984575,0.28668240632059583,0.00657299886175073,578,51
+Robustness: drop GER > 100,Pooled OLS (between + within),elec10,1.8277673035318165,1.1089488089060244,0.09987899415061834,578,51
+Robustness: drop GER > 100,Pooled OLS (between + within),net10,0.4364379859791322,1.407154952031141,0.7565587329828402,578,51
+Robustness: drop GER > 100,Pooled OLS (between + within),cmort10,-2.078003892608466,0.3727301149165449,3.869331680363838e-8,578,51
+Robustness: drop GER > 100,Two-way fixed effects (within country),gdp10,0.28426840140016596,0.20380578945318092,0.16369043499433275,578,51
+Robustness: drop GER > 100,Two-way fixed effects (within country),elec10,3.3361726854858933,1.1284764178820594,0.003258937575711255,578,51
+Robustness: drop GER > 100,Two-way fixed effects (within country),net10,0.1816842447342336,0.9858102660360284,0.8538527111818651,578,51
+Robustness: drop GER > 100,Two-way fixed effects (within country),cmort10,-0.43734832450118655,0.522678470869142,0.40313276889250593,578,51
+Robustness: drop GER > 100,Two-way FE + country-specific linear trends,gdp10,0.053842985587863434,0.20059105932095286,0.7884958896510053,578,51
+Robustness: drop GER > 100,Two-way FE + country-specific linear trends,elec10,0.23632686318504975,0.8998530679501223,0.7929554512993696,578,51
+Robustness: drop GER > 100,Two-way FE + country-specific linear trends,net10,-0.3748650810737109,0.7700673732951576,0.6266368720382471,578,51
+Robustness: drop GER > 100,Two-way FE + country-specific linear trends,cmort10,0.3357670203035284,0.5733188228397735,0.558396491662837,578,51
