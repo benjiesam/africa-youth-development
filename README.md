@@ -10,11 +10,13 @@ A reproducible R analysis of two youth development domains, **education** and **
 The gaps in the data are treated as a finding in their own right rather than something to clean away.
 
 **Part 1, schooling**
+
 1. **Coverage.** How much of the record actually exists, and does missingness follow a pattern?
 2. **Trend.** How much did enrolment rise once we stop letting the set of reporting countries change from year to year? Are lagging countries catching up?
 3. **Correlates.** Do the familiar cross-country correlates (income, electricity, internet, child mortality) also track enrolment *within* a country over time?
 
 **Part 2, work**
+
 4. **Gender.** How large is the gap between young women and young men in NEET (not in employment, education or training)?
 5. **Measurement.** Does youth unemployment tell the same story as NEET, and which one simply tracks national income?
 
@@ -94,7 +96,7 @@ To confirm the committed Part 2 subset against the full Kaggle file, see `R/prep
 ## Limitations
 
 - **Two domains, not a full youth development index.** Youth health and civic participation are not covered. The total `unemployment_rate` in the Part 1 file is not used, and neither are its composite indices (for example `human_development_index`), which are the dataset author's own constructions.
-- **Part 2 dataset provenance.** The NEET dataset is recent and lightly used on Kaggle, and its status columns are empty for every African row. Its near-complete youth unemployment series, including values to 2025, is almost certainly modelled (ILO-style) rather than observed; recent years may be projections. Spot checks against official ILO or World Bank figures are advisable before citing country values. Single-year jumps (for example Mauritius 2020, Niger 2017) are kept as published.
+- **Part 2 dataset provenance.** The NEET dataset is recent and lightly used on Kaggle, and its status columns are empty for every African row. Spot checks match the World Bank exactly (see Data validation), but only a few countries were checked. The youth unemployment series is ILO model output, and its most recent years are likely projections rather than estimates from surveys. Single-year jumps (for example Mauritius 2020, Niger 2017) are kept as published.
 - **NEET is sparse and cross-sectional.** With a median of 4 observations per country (among the 51 with any), Part 2 does not attempt within-country models; its income and enrolment comparisons are between-country associations only.
 - **Older WDI vintage in Part 1.** Missing years match the live World Bank series (Ghana 2010 and Kenya 2010-2012 are missing there too), but values differ slightly because WDI revises its back data (Ghana 2009: 48.8 here vs 47.9 in the current release). Results describe this snapshot.
 - **GDP is in current US dollars.** Devaluations (for example Nigeria, 3,099 to 1,969 US$ per head between 2014 and 2017) appear as income falls. This adds noise to the within-country GDP coefficients, biasing them toward zero, so the "GDP fades within countries" result is weaker evidence than its standard errors suggest. The file has no constant-price series.
